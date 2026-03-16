@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>this ai?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>this ai?</h1>
+            <p class="subtitle">legacy vs ai — can you tell the difference?</p>
+            <div class="stats">
+                <span id="ai-count" class="stat-badge">AI: 0</span>
+                <span id="legacy-count" class="stat-badge">Legacy: 0</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="image-container">
+                <img id="current-image" src="" alt="Artwork">
+                <div class="image-loader hidden" id="image-loader">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="ai-btn" class="btn btn-ai">yes, ai</button>
+                <button id="human-btn" class="btn btn-human">hell no</button>
+            </div>
+
+            <div id="notification" class="notification hidden"></div>
+        </main>
+
+        <footer>
+            <div class="progress">
+                <span id="current-index">0</span>/<span id="total-images">0</span>
+            </div>
+            <p class="hint">Нажимай 1 (AI) или 2 (Legacy) на клавиатуре</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
